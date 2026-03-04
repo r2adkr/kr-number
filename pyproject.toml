@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kr-number"
+version = "0.1.1"
+description = "Simple Korean Number Unit Converter"
+readme = "README.md"
+authors = [{ name = "r2adkr", email = "r2adkr05@gmail.com" }]
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/r2adkr/kr-number"
